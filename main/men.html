@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uniqlo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="/images/uniqlo.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body class="overflow-x-hidden">
+  <header class="flex justify-around items-center w-full top-12 start-0 
+     text-white bg-transparent items-center gap-10 fixed z-40 ">
+   
+     <div class="flex  items-center gap-5">
+      <img class="size-10" src="/images/uniqlo.png">
+      <img class="size-10" src="/images/uniqlo.png" alt="">
+     </div>
+
+     <nav style="text-shadow: 1px 1px 1px black;" class="font-twemoji flex 
+      w-[40%] gap-1 items-center gap-[7em] justify-center absolute top-[3em] lg:justify-around lg:top-[0em] lg:relative">
+      <a class="text-[19px] active:underline" href="/main/index.html">WOMEN</a>
+      <a class="text-[19px] active:underline underline" href="/main/men.html">MEN</a>
+      <a class="text-[19px] active:underline" href="/main/kids.html">KIDS</a>
+      <a class="text-[19px] active:underline" href="/main/babys.html">BABY</a>
+     </nav>
+
+      <div class="flex items-center gap-4 w-[20%] lg:justify-around">
+        <i class="text-2xl fas fa-search icon relative inline-block" type="button" id="search"></i>
+        <i class="text-2xl far fa-heart"></i>
+        <a href="../main/login.html"><i class="text-2xl far fa-user"></i></a>
+       <a href="../main/cart.html"><i class="text-2xl fas fa-shopping-cart"></i></a>
+       <a href="../main/menu.html"><i class="text-2xl fas fa-bars"></i></a>
+      </div>
+
+      <div class="absolute -top-12 py-[8px] hidden  bg-white text-black w-[100%] flex flex-col gap-[1em] h-screen lg:h-[70vh] z-40 " id="searchDisplay">
+        <i class="fas fa-chevron-left absolute text-2xl top-6 left-4" id="leftarrow"></i>
+       <i class="absolute top-[1em] left-[3em] text-2xl z-40 fas fa-search "></i> 
+       <input class="ml-14 relative px-[3.5em] w-[36em] py-[1.2em] placeholder:text-[22px] border border-[1px] rounded-[4em] " type="search" name="search" placeholder="Search by keyword">
+        <div class="px-[45px] flex items-center gap-[2em] tracking-tight text-[15px] justify-start font-light">
+         <p class="flex flex-col"><i class="fas fa-camera px-3 text-[23px] text-gray-700"></i>Image <br/> Search</p>
+         <P class="flex flex-col"><i class="fas fa-store px-2 text-[23px] text-gray-700"></i>Store</P>
+         <p class="flex flex-col"><i class="far fa-message px-[4px] text-[23px] text-gray-700"></i>FAQ </p>
+        </div>
+        <hr class="mb-[1em] ">
+        <p class="text-[21px] px-[24px]">Trending</p>
+
+        <div class="px-[25px] flex flex-row overflow-scroll " style="scrollbar-width: none;">
+
+           <i class="relative top-[0.9em] left-[40px] z-40 fas fa-search  text-2xl"></i> 
+          <input class=" pl-[3em] py-[22px] placeholder:text-[18px] placeholder:text-black tracking-tight border border-[1px] rounded-[5em] " type="search" name="search" placeholder="STUDIO GHIBLI">
+
+          <i class="fas fa-search relative text-black relative top-[0.9em] left-[40px] text-2xl z-40"></i>
+          <input type="text" name="button" placeholder="CHIIKAWA x JOKE...." class="relative border border-[10px]-black rounded-[5em]  pl-[3em] py-[8px] placeholder:text-[18px] placeholder:text-black tracking-tight" >
+
+          <i class="fas fa-search relative z-40 text-2xl text-black top-[0.9em] left-[40px]"></i>
+          <input type="text" name="button" placeholder="Ai Yazawai " class=" border border-[10px]-black relative  rounded-[5em] pl-[3em] py-[13px] placeholder:text-[18px] placeholder:text-black tracking-tight">
+
+          <i class="fas fa-search relative text-2xl text-black top-[0.9em] left-[40px] z-40"></i> 
+          <input type="text" name="button" placeholder="UNIQLO:C"  class=" border border-[10px]-black relative  rounded-[5em] pl-[3em] py-[13px] placeholder:text-[18px] placeholder:text-black tracking-tight">
+           
+          <i class="fas fa-search relative text-2xl text-black top-[0.9em] left-[40px] z-40"></i>
+          <input type="text" name="button" placeholder="Linen" class="border border-[10px]-black relative  rounded-[5em] pl-[3em] py-[13px] placeholder:text-[18px] placeholder:text-black tracking-tight">
+
+          <i class="fas fa-search relative text-2xl text-black top-[0.9em] left-[40px] z-40"></i>
+          <input type="text" name="button" placeholder="Bra Top" class="border border-[10px]-black relative  rounded-[5em] pl-[3em] py-[13px] placeholder:text-[18px] placeholder:text-black tracking-tight"> 
+
+      </div>
+       <p class=" px-[24px] text-[21px] flex justify-between">Search history
+        <i id="trash" class="fas fa-trash z-40 relative text-[20px] text-gray-600"></i></p>
+        <hr>
+      <p class=" px-[24px] text-[21px] mt-4">You can see your search history here</p>
+      </div>
+    </header>
+    <main>
+    <section class="relative h-screen">
+    <img id="twelve" class="h-full w-full object-cover" src="/images/summer.jpg" alt="">
+    
+    <div class="mt-14 absolute top-80 left-12  text-white flex-col"
+     style="text-shadow: 1px 1px 1px black;">
+     <button class="text-white bg-blue-400 py-1 px-4 rounded-2xl">New colors</button>
+      <p class="text-3xl mt-5">Beyond Basic T-Shirts</p>
+      <p class="text-[20px]">Shop tees with attention to design detail.</p>
+    </div>
+  </section>
+
+  <section class="relative h-screen">
+    <img id="twelve" class="h-full w-full object-cover" src="/images/dog.jpg" alt="">
+    
+    <div class="mt-14 absolute top-80 left-12  text-white flex-col "
+     style="text-shadow: 2px 2px 10px black;">
+     <button class="text-white text-
+     bg-red-600 py-[1px] px-9 rounded-2xl font-bold">SALE</button>
+      <p class="text-3xl mt-5">Summer Style Now for Less</p>
+      <p class="text-[20px]">Save on the hottest looks of the summer.</p>
+    </div>
+  </section>
+
+ <section class="relative h-screen">
+    <img id="twelve" class="h-full w-full object-cover" src="/images/friends.jpg" alt="">
+    
+    <div class="mt-14 absolute top-80 left-12  text-white flex-col "
+     style="text-shadow: 2px 2px 10px black;">
+      <p class="text-3xl">Let's Go Back to School!</p>
+      <p class="text-[20px]">Hit the books in stylish, comfortable LifeWear.</p>
+    </div>
+  </section>
+
+  <section class="relative h-screen">
+    <img id="twelve" class="h-full w-full object-cover" src="/images/person.jpg" alt="">
+    
+    <div class="mt-14 absolute top-80 left-12  text-white flex-col "
+     style="text-shadow: 2px 2px 10px black;">
+      <p class="text-3xl">Airy Linen Layers</p>
+      <p class="text-[20px]">Breezy comfort by nature.</p>
+    </div>
+  </section>
+
+  <section class="w-full h-screen relative">
+    <img id="third" class="w-full h-full inset-0 object-cover relative top-0 left-0 " src="/images/beach.jpg">
+    <div class="absolute font-lucida san top-80 mt-12 tracking-widest left-9 text-white ">
+      <div class="tracking-wide  left-9 mt-9 text-white flex flex-col" style="text-shadow: 2px 2px 10px black;">
+        <p class="text-3xl">Casual Shirt Collection</p>
+        <p class="text-[20px]">Shop perfect summer layers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="relative h-screen">
+    <img id="fourth" class="h-full w-full object-cover relative top-0 left-0" src="/images/jean.jpg" alt="">
+    <div class="mt-14 absolute top-80 left-12 text-white flex-col gap-1 tracking-wide"
+     style="text-shadow: 2px 2px 10px black;">
+      <p class="text-3xl">High- Quality Denim</p>
+      <p class="text-[20px]">Shop our lineup of jeans in a variety of fits and fades.</p>
+    </div>
+  </section>
+
+  <section class="relative h-screen">
+    <img id="fifth" class="h-full w-full object-cover relative top-0 left-0" src="/images/bag.jpg" alt="">
+    <div class="mt-14 absolute top-80 left-12  text-white flex-col "
+     style="text-shadow: 2px 2px 10px black;">
+      <p class="text-3xl mt-14">Breezy Shorts for Cool Comfort</p>
+      <p class="text-[20px]">Style and support all in one easy top.</p>
+    </div>
+  </section>
+
+  <section class="relative h-screen">
+    <img id="sixth" class="h-full w-full object-cover relative top-0 left-0" src="/images/ball.jpg" alt="">
+    <div class="mt-14 absolute top-80 left-12  text-white flex-col "
+     style="text-shadow: 2px 2px 10px black;">
+     <img src="/images/sport.png" alt="utility sport logo">
+      <p class="text-3xl">Sport Utility Wear</p>
+      <p class="text-[20px]">Innovative and high-performance activewear.</p>
+    </div>
+  </section>
+
+  <section class="relative h-screen">
+    <img id="seventh" class="h-full w-full object-cover relative top-0 left-0" src="/images/watch.jpg" alt="">
+    <div class="mt-14 absolute top-80 left-12  text-white flex-col "
+     style="text-shadow: 2px 2px 10px black;">
+     <div class="relative bottom-12">
+      <p class="text-3xl">LifeWear</p>
+      <p class="text-[19px] tracking-tight">COLLECTION</p>
+     </div>
+      <p class="text-3xl">2025 Fall/Winter Collection</p>
+      <p class="text-[20px]">Experience high-quality seasonal style.</p>
+    </div>
+  </section>
+
+  <section class="relative h-screen">
+    <img id="eight" class="h-full w-full object-cover relative top-0 left-0" src="/images/stander.jpg" alt="">
+    <div class="mt-14 absolute top-80 left-12  text-white flex-col "
+     style="text-shadow: 2px 2px 10px black;">
+     <img class="w-[7em] relative bottom-12" src="/images/clogo.png" alt="">
+      <p class="text-3xl relative bottom-5">UNIQLO : C Pre-Launch</p>
+       <p class="text-[20px] relative bottom-5">Shop new select early arrivals.</p>
+    </div>
+  </section>
+
+  <section class="relative h-screen">
+    <img id="ninth" class="h-full w-full object-cover relative top-0 left-0" src="/images/mask.jpg" alt="">
+    <div class="mt-14 absolute top-80 left-12  text-white flex-col "
+     style="text-shadow: 1px 1px 3px black;">
+      <h1 class="text-red-600 text-[3em] relative bottom-12 tracking-tight"
+      style="font-family:Franklin Gothic Medium; text-shadow: 1px 1px 1px transparent;">UT</h1>
+      <p class="text-[29px] mt-[-60px]">Just Arrived: TOY STORY</p>
+      <p class="text-[20px] mt-2">Reach for the sky with new graphic tees.</p>
+       <p class="text-[10px] font-bold">&#169Disney/Pixar</p>
+    </div>
+  </section>
+
+  <section class="relative h-screen">
+    <img id="tenth" class=" h-full w-full object-cover relative top-0 left-0 " src="/images/advert.jpg" alt="">
+    <div class="mt-14 absolute top-80 left-12  text-white flex-col "
+     style="text-shadow: 2px 2px 10px black;">
+      <p class="text-[27px]">Arriving 7/31: UTGP2025 x TATE MODERN</p>
+      <p class="text-[20px]">Preview winning designs from the UT Grand Prix.</p>
+      <p>&#169Disney</p>
+       <p class="text-[10px] tracking-tight relative top-16 left-11">Tate 2025</p>
+    </div>
+  </section>
+
+  <section class="relative h-screen">
+    <img id="eleventh" class="h-full w-full relative top-0 left-0" src="/images/shirt.jpg" alt="">
+    <div class="mt-14 absolute top-80 left-12  text-white flex-col "
+     style="text-shadow: 2px 2px 10px black;">
+     <img src="/images/MASTER.png" alt="">
+      <p class="text-3xl">Masterpiece: Simple Made Better</p>
+      <p class="text-[20px]">Everyday basics updated to reflect the times.</p>
+    </div>
+  </section>
+
+  </main>
+
+  <script src="/jsfile/index.js"></script>
+</body>
+</html>

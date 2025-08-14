@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="/images/uniqlo.png" type="image/png">
+  <title>Cart</title>
+
+</head>
+
+<body>
+  <header class="fixed bg-white w-full z-40 flex justify-between items-center px-4 ">
+    <div class="flex items-center gap-5 p-5" >
+      <img title="UNIQLO home" src="/images/uniqlo.png" alt="uniqloicon"  class="w-[3em]" >
+      <img title="GU home" src="/images/guicon.png" alt="GU icon" class="w-[3em]">
+    </div>
+
+    <div id="account" class="relative group">
+      <div id="account" class="flex flex-col left-[27em]">
+          <i class="far fa-user text-2xl absolute bottom-[0px] left-3 hover:text-gray-500"></i>
+          <p class="-mb-[2em] tracking-tight text-[15px] font-light">Account</p>
+      </div>
+      
+      <div id="accountDisplay" class="absolute z-40 bg-white hidden w-screen py-4 px-4 text-[22px] h-max -right-4 lg:right-2 lg:w-[450px] top-8 border-2 border-gray-300 group-hover:block  transition-all duration-700">
+          <ul class="space-y-5 p-3">
+              <li>Membership</li>
+              <hr>
+              <li>Coupons</li>
+              <hr>
+              <li>Purchase History</li>
+              <hr>
+              <li>Create an account</li>
+              <hr>
+              <li>Login</li>
+          </ul>
+      </div>
+  </div>
+</header>
+
+<main class="relative top-[6em] p-4">
+  <div>
+  <img class="size-37" src="/images/uniqloshop.jpg" alt="Uniqlo Shop">
+  <h1 class="text-[30px] font-[400] pb-[20px]">Shopping cart</h1>
+  <hr class="border-1 border-gray-300 ">
+  <p class="text-[19px] py-[20px]">Your cart is currently empty.</p>
+  <img class="py-[40px]" src="/images/shoppingcart.png" alt="">
+  </div>
+   
+  <div class="flex flex-col gap-5 tracking-tight">
+    <h2 class="text-3xl">Recommended For You</h2>
+    <hr>
+    <h3 class="text-2xl">Men Trending Best Sellers</h3>
+
+    <div class="flex overflow-scroll w-full" style="scrollbar-width: none;">
+
+      <div class="w-[18em] shrink-0 flex flex-col gap-2">
+        <img class="w-full" src="/images/usgoods1.avif" alt="men best sellers">
+
+        <div class="flex gap-3 items-center justify-start">
+         <span class="bg-gray-200 inline-block w-6 h-6 rounded-3xl"></span>
+        <span class="bg-gray-400 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-gray-700 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-[black] inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-pink-200 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="text-2xl">+</span>
+         <i id="favourite" class="far fa-heart pl-[50px] text-3xl inline-block relative" type="button"></i>
+        </div>
+       
+        <div class="flex flex-col font-[400] gap-1">
+
+        <span class="text-gray-500 text-[20px] tracking-tight">UNISEX, XXS-3XL</span>
+        <span class="text-[19px] leading-7">AIRism Cotton Oversized T-Shirt | Half-Sleeve</span>
+        <span class="font-[400] text-[24px]">$19.90</span>
+        <span class="text-gray-500 text-[18px] leading-5">Back in stock (some colors / sizes), Made with recycled materials</span>
+        <span class=""><i class="fas fa-star">4.8</i>(999+)</span>
+
+        </div>
+      </div>
+
+      <div class="w-[18em] shrink-0 flex flex-col gap-2">
+        <img class="w-full" src="/images/usgoods1.avif" alt="men best sellers">
+
+        <div class="flex gap-3 items-center justify-start">
+         <span class="bg-gray-200 inline-block w-6 h-6 rounded-3xl"></span>
+        <span class="bg-gray-400 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-gray-700 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-[black] inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-pink-200 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="text-2xl">+</span>
+         <i id="favourite" class="far fa-heart pl-[50px] text-3xl inline-block relative" type="button"></i>
+        </div>
+       
+        <div class="flex flex-col font-[400] gap-1">
+
+        <span class="text-gray-500 text-[20px] tracking-tight">UNISEX, XXS-3XL</span>
+        <span class="text-[19px] leading-7">AIRism Cotton Oversized T-Shirt | Half-Sleeve</span>
+        <span class="font-[400] text-[24px]">$19.90</span>
+        <span class="text-gray-500 text-[18px] leading-5">Back in stock (some colors / sizes), Made with recycled materials</span>
+        <span class=""><i class="fas fa-star">4.8</i>(999+)</span>
+
+        </div>
+      </div>
+
+      <div class="w-[18em] shrink-0 flex flex-col gap-2">
+        <img class="w-full" src="/images/usgoods1.avif" alt="men best sellers">
+
+        <div class="flex gap-3 items-center justify-start">
+         <span class="bg-gray-200 inline-block w-6 h-6 rounded-3xl"></span>
+        <span class="bg-gray-400 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-gray-700 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-[black] inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-pink-200 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="text-2xl">+</span>
+         <i id="favourite" class="far fa-heart pl-[50px] text-3xl inline-block relative" type="button"></i>
+        </div>
+       
+        <div class="flex flex-col font-[400] gap-1">
+
+        <span class="text-gray-500 text-[20px] tracking-tight">UNISEX, XXS-3XL</span>
+        <span class="text-[19px] leading-7">AIRism Cotton Oversized T-Shirt | Half-Sleeve</span>
+        <span class="font-[400] text-[24px]">$19.90</span>
+        <span class="text-gray-500 text-[18px] leading-5">Back in stock (some colors / sizes), Made with recycled materials</span>
+        <span class=""><i class="fas fa-star">4.8</i>(999+)</span>
+
+        </div>
+      </div>
+      <div class="w-[18em] shrink-0 flex flex-col gap-2">
+        <img class="w-full" src="/images/usgoods1.avif" alt="men best sellers">
+
+        <div class="flex gap-3 items-center justify-start">
+         <span class="bg-gray-200 inline-block w-6 h-6 rounded-3xl"></span>
+        <span class="bg-gray-400 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-gray-700 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-[black] inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-pink-200 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="text-2xl">+</span>
+         <i id="favourite" class="far fa-heart pl-[50px] text-3xl inline-block relative" type="button"></i>
+        </div>
+       
+        <div class="flex flex-col font-[400] gap-1">
+
+        <span class="text-gray-500 text-[20px] tracking-tight">UNISEX, XXS-3XL</span>
+        <span class="text-[19px] leading-7">AIRism Cotton Oversized T-Shirt | Half-Sleeve</span>
+        <span class="font-[400] text-[24px]">$19.90</span>
+        <span class="text-gray-500 text-[18px] leading-5">Back in stock (some colors / sizes), Made with recycled materials</span>
+        <span class=""><i class="fas fa-star">4.8</i>(999+)</span>
+
+        </div>
+      </div>
+      <div class="w-[18em] shrink-0 flex flex-col gap-2">
+        <img class="w-full" src="/images/usgoods1.avif" alt="men best sellers">
+
+        <div class="flex gap-3 items-center justify-start">
+         <span class="bg-gray-200 inline-block w-6 h-6 rounded-3xl"></span>
+        <span class="bg-gray-400 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-gray-700 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-[black] inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-pink-200 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="text-2xl">+</span>
+         <i id="favourite" class="far fa-heart pl-[50px] text-3xl inline-block relative" type="button"></i>
+        </div>
+       
+        <div class="flex flex-col font-[400] gap-1">
+
+        <span class="text-gray-500 text-[20px] tracking-tight">UNISEX, XXS-3XL</span>
+        <span class="text-[19px] leading-7">AIRism Cotton Oversized T-Shirt | Half-Sleeve</span>
+        <span class="font-[400] text-[24px]">$19.90</span>
+        <span class="text-gray-500 text-[18px] leading-5">Back in stock (some colors / sizes), Made with recycled materials</span>
+        <span class=""><i class="fas fa-star">4.8</i>(999+)</span>
+
+        </div>
+      </div>
+      <div class="w-[18em] shrink-0 flex flex-col gap-2">
+        <img class="w-full" src="/images/usgoods1.avif" alt="men best sellers">
+
+        <div class="flex gap-3 items-center justify-start">
+         <span class="bg-gray-200 inline-block w-6 h-6 rounded-3xl"></span>
+        <span class="bg-gray-400 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-gray-700 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-[black] inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-pink-200 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="text-2xl">+</span>
+         <i id="favourite" class="far fa-heart pl-[50px] text-3xl inline-block relative" type="button"></i>
+        </div>
+       
+        <div class="flex flex-col font-[400] gap-1">
+
+        <span class="text-gray-500 text-[20px] tracking-tight">UNISEX, XXS-3XL</span>
+        <span class="text-[19px] leading-7">AIRism Cotton Oversized T-Shirt | Half-Sleeve</span>
+        <span class="font-[400] text-[24px]">$19.90</span>
+        <span class="text-gray-500 text-[18px] leading-5">Back in stock (some colors / sizes), Made with recycled materials</span>
+        <span class=""><i class="fas fa-star">4.8</i>(999+)</span>
+
+        </div>
+      </div>
+      <div class="w-[18em] shrink-0 flex flex-col gap-2">
+        <img class="w-full" src="/images/usgoods1.avif" alt="men best sellers">
+
+        <div class="flex gap-3 items-center justify-start">
+         <span class="bg-gray-200 inline-block w-6 h-6 rounded-3xl"></span>
+        <span class="bg-gray-400 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-gray-700 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-[black] inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-pink-200 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="text-2xl">+</span>
+         <i id="favourite" class="far fa-heart pl-[50px] text-3xl inline-block relative" type="button"></i>
+        </div>
+       
+        <div class="flex flex-col font-[400] gap-1">
+
+        <span class="text-gray-500 text-[20px] tracking-tight">UNISEX, XXS-3XL</span>
+        <span class="text-[19px] leading-7">AIRism Cotton Oversized T-Shirt | Half-Sleeve</span>
+        <span class="font-[400] text-[24px]">$19.90</span>
+        <span class="text-gray-500 text-[18px] leading-5">Back in stock (some colors / sizes), Made with recycled materials</span>
+        <span class=""><i class="fas fa-star">4.8</i>(999+)</span>
+
+        </div>
+      </div>
+      <div class="w-[18em] shrink-0 flex flex-col gap-2">
+        <img class="w-full" src="/images/usgoods1.avif" alt="men best sellers">
+
+        <div class="flex gap-3 items-center justify-start">
+         <span class="bg-gray-200 inline-block w-6 h-6 rounded-3xl"></span>
+        <span class="bg-gray-400 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-gray-700 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-[black] inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-pink-200 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="text-2xl">+</span>
+         <i id="favourite" class="far fa-heart pl-[50px] text-3xl inline-block relative" type="button"></i>
+        </div>
+       
+        <div class="flex flex-col font-[400] gap-1">
+
+        <span class="text-gray-500 text-[20px] tracking-tight">UNISEX, XXS-3XL</span>
+        <span class="text-[19px] leading-7">AIRism Cotton Oversized T-Shirt | Half-Sleeve</span>
+        <span class="font-[400] text-[24px]">$19.90</span>
+        <span class="text-gray-500 text-[18px] leading-5">Back in stock (some colors / sizes), Made with recycled materials</span>
+        <span class=""><i class="fas fa-star">4.8</i>(999+)</span>
+
+        </div>
+      </div>
+      <div class="w-[18em] shrink-0 flex flex-col gap-2">
+        <img class="w-full" src="/images/usgoods1.avif" alt="men best sellers">
+
+        <div class="flex gap-3 items-center justify-start">
+         <span class="bg-gray-200 inline-block w-6 h-6 rounded-3xl"></span>
+        <span class="bg-gray-400 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-gray-700 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-[black] inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-pink-200 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="text-2xl">+</span>
+         <i id="favourite" class="far fa-heart pl-[50px] text-3xl inline-block relative" type="button"></i>
+        </div>
+       
+        <div class="flex flex-col font-[400] gap-1">
+
+        <span class="text-gray-500 text-[20px] tracking-tight">UNISEX, XXS-3XL</span>
+        <span class="text-[19px] leading-7">AIRism Cotton Oversized T-Shirt | Half-Sleeve</span>
+        <span class="font-[400] text-[24px]">$19.90</span>
+        <span class="text-gray-500 text-[18px] leading-5">Back in stock (some colors / sizes), Made with recycled materials</span>
+        <span class=""><i class="fas fa-star">4.8</i>(999+)</span>
+
+        </div>
+      </div>
+      <div class="w-[18em] shrink-0 flex flex-col gap-2">
+        <img class="w-full" src="/images/usgoods1.avif" alt="men best sellers">
+
+        <div class="flex gap-3 items-center justify-start">
+         <span class="bg-gray-200 inline-block w-6 h-6 rounded-3xl"></span>
+        <span class="bg-gray-400 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-gray-700 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-[black] inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-pink-200 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="text-2xl">+</span>
+         <i id="favourite" class="far fa-heart pl-[50px] text-3xl inline-block relative" type="button"></i>
+        </div>
+       
+        <div class="flex flex-col font-[400] gap-1">
+
+        <span class="text-gray-500 text-[20px] tracking-tight">UNISEX, XXS-3XL</span>
+        <span class="text-[19px] leading-7">AIRism Cotton Oversized T-Shirt | Half-Sleeve</span>
+        <span class="font-[400] text-[24px]">$19.90</span>
+        <span class="text-gray-500 text-[18px] leading-5">Back in stock (some colors / sizes), Made with recycled materials</span>
+        <span class=""><i class="fas fa-star">4.8</i>(999+)</span>
+
+        </div>
+      </div>
+      <div class="w-[18em] shrink-0 flex flex-col gap-2">
+        <img class="w-full" src="/images/usgoods1.avif" alt="men best sellers">
+
+        <div class="flex gap-3 items-center justify-start">
+         <span class="bg-gray-200 inline-block w-6 h-6 rounded-3xl"></span>
+        <span class="bg-gray-400 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-gray-700 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-[black] inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="bg-pink-200 inline-block w-5 h-5 rounded-3xl"></span>
+        <span class="text-2xl">+</span>
+         <i id="favourite" class="far fa-heart pl-[50px] text-3xl inline-block relative" type="button"></i>
+        </div>
+       
+        <div class="flex flex-col font-[400] gap-1">
+
+        <span class="text-gray-500 text-[20px] tracking-tight">UNISEX, XXS-3XL</span>
+        <span class="text-[19px] leading-7">AIRism Cotton Oversized T-Shirt | Half-Sleeve</span>
+        <span class="font-[400] text-[24px]">$19.90</span>
+        <span class="text-gray-500 text-[18px] leading-5">Back in stock (some colors / sizes), Made with recycled materials</span>
+        <span class=""><i class="fas fa-star">4.8</i>(999+)</span>
+
+        </div>
+      </div>
+     
+      
+     
+    </div>
+
+    <div id="login" class="flex flex-col gap-6 font-[400] bg-white absolute p-4 hidden top-[55em] left-[4em] lg:left-[30em] lg:top-[66em]" style="box-shadow: 0px 0px 2px black;">
+          <h1 class="text-[26px] flex justify-between">LOGIN <i class="fas fa-remove" id="removeLogin"></i></h1>
+          <hr>
+          <p class="text-[18px]">Please log in to your online store account to add to wish list</p>
+          <button class="bg-black text-white border border-black w-full text-[20px] py-[1em] rounded-[3em]">LOG IN</button>
+        </div>
+
+    <button id="shopping" class="bg-white text-black text-[20px] py-[1em] rounded-[3em] border border-black mb-[8em]">CONTINUE SHOPPING</button>
+  </div>
+</main>
+
+<footer class="px-8 py-[40px] flex flex-col bg-gray-100">
+    <a href="../main/cookie.html" class="font-[600] text-[20px] mb-3 tracking-tight">Cookie Settings</a>
+    <hr class="border-t border-gray-400">
+    <div class="text-[18px] text-gray-700 pt-[2em] tracking-tight lg:flex lg:gap-3">
+    <p>Copyright &#169 UNIQLO Co., Ltd. All rights reserved. | Copyright &#169 G.U. CO., Ltd All rights reserved.</p>
+     </div>
+  </footer>
+
+  <script src="/jsfile/cart.js"></script>
+</body>
+</html>

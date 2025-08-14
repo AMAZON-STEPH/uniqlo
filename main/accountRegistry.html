@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="/images/uniqlo.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <title>Create an account</title>
+</head>
+<body class="overflow-x-hidden">
+  <header class="fixed bg-white w-full z-40 flex justify-between items-center px-4 ">
+    <div class="flex items-center gap-5 p-5" >
+      <img title="UNIQLO home" src="/images/uniqlo.png" alt="uniqloicon"  class="w-[3em]" >
+      <img title="GU home" src="/images/guicon.png" alt="GU icon" class="w-[3em]">
+    </div>
+
+    <div id="account" class="relative group">
+      <div id="account" class="flex flex-col left-    [27em]">
+          <i class="far fa-user text-2xl absolute bottom-[0px] left-3 hover:text-gray-500"></i>
+          <p class="-mb-[2em] tracking-tight text-[15px] font-light">Account</p>
+      </div>
+
+      <div id="accountDisplay" class="absolute z-40 bg-white hidden w-screen py-4 px-4 text-[22px] h-max -right-4 lg:right-2 lg:w-[450px] top-8 border-2 border-gray-300 group-hover:block  transition-all duration-700">
+          <ul class="space-y-5 p-3">
+              <li>Membership</li>
+              <hr>
+              <li>Coupons</li>
+              <hr>
+              <li>Purchase History</li>
+              <hr>
+              <li>Create an account</li>
+              <hr>
+              <li>Login</li>
+          </ul>
+      </div>
+   </div>
+    </header>
+
+    <main class="relative top-[10em]">
+      <div class="pb-9 px-8">
+      <h1 class="text-4xl font-[400]">Create an account</h1>
+      <p class="text-[20px] font-[400] tracking-tight">After registration is completed, a registration confirmation email will be sent to the email address you entered. (Please check your e-mail reception settings before registering.)</p>
+      </div>
+      <a href="/main/mail.html" class="text-blue-800 hover:text-blue-500 py-3 text-[20px] px-8">Mail settings</a>
+      <hr>
+
+       <h2 class=" text-2xl font-[500] tracking-wide px-8 pt-[2em]">Profile details</h2>
+
+      <form action="" class="px-8 font-[400] text-[22px]">
+        <div class="flex flex-col gap-7 mb-[9em] flex flex-col gap-7  lg:mb-[6em]">
+          <p class="relative left-[25em] text-[20px] lg:left-[40em] top-8">Required <span class="text-blue-800 font-bold">*</span></p>
+
+          <label for="email" class="text-[20px]">Email address <span class="text-blue-800 font-bold">*</span></label>
+          <input type="email" name="email" id="emailAddress" placeholder="XXX@uniqlo.com" class="border border-gray-800 py-4 px-2 placeholder:text-[20px] placeholder:text-gray-600 lg:w-[43em]">
+
+            <p id="p2" class="text-[17px] -mt-[1em]"></p>
+
+            <label for="email" class="text-[20px]">Re-Enter Your Email address <span class="text-blue-800 font-bold">*</span></label>
+            
+          <input type="email" name="email" id="emailRenter" placeholder="XXX@uniqlo.com" class="border border-gray-800 py-4 px-2  placeholder:text-[20px] placeholder:text-gray-600
+          lg:w-[43em]">
+          <p id="p3" class="text-[17px] -mt-[1em]"></p>
+ 
+
+       <label for="password" class="text-[20px] mb-2">Password <span class="text-blue-800 font-bold">*</span></label>
+      <input id="password" type="password" name="password" id="" placeholder="Please enter a password" class="border border-gray-800 py-5 px-2  placeholder:text-[20px] placeholder:text-gray-600
+       lg:pr-[7em] lg:w-[30em]">
+
+       <i id="show" class="fas fa-eye-slash text-2xl relative bottom-[3.3em] left-[22em] hover:text-gray-500 font-light"></i>
+
+       <p id="p1" class="text-[17px] -mt-[2em]"></p>
+
+       <ul class="text-[22px] flex flex-col -mt-[3em]">
+
+        <i id="fanumber" class="far fa-circle relative top-[28px]"></i>
+        <li id="letternumber" class="ml-[30px]">Between 8 and 20 characters</li>
+
+        <i id="faletter" class="far fa-circle relative top-[28px]"></i>
+        <li id="caseletter" class="ml-[30px]">Contain both numbers and letters</li>
+
+        <i id="faspecial" class="far fa-circle relative top-[28px]"></i>
+        <li id="letterspecial" class="ml-[30px]">Can use special characters: !"#$%&'()*+,-/:;<=>?@[]_`{}|~</li>
+       </ul>
+       
+       <label for="email" class="text-[20px]">Zip code</label>
+          <input type="email" name="email" id="" placeholder="Please enter zip code." class="border border-gray-800 py-4 px-2  placeholder:text-[20px] placeholder:text-gray-600 lg:w-[43em]">
+          <p id="p4"></p>
+
+       <label for="email" class="text-[20px]">Birthday</label>
+          <input type="text" name="date of birth" id="" placeholder="MM/DD/YYYY" class="border border-gray-800 py-4 px-2  placeholder:text-[20px] placeholder:text-gray-600
+          lg:w-[43em]">
+          <p class="text-gray-600 text-[18px]">Enter your birthday (MM/DD/YYYY) in that order. You are unable to edit your birthday after you register.</p>
+           <div class="flex flex-col">
+          <label for="gender" class="text-[20px]">Gender</label>
+          <input type="radio">Female
+          <input type="radio">Male
+          <input type="radio">Decline to state / Other
+          </div>
+          <p class="text-gray-600 text-[18px]">You can receive recommendations of our items based on your registered information, such as gender.</p>
+        
+        <hr>
+
+        <input type="text" name="number" placeholder="Input referral code. (Optional)" class="border border-gray-800 py-5 px-2  placeholder:text-[20px] placeholder:text-gray-600 lg:pr-[7em] lg:w-[30em]">
+        <p class="text-gray-600 text-[18px] ">Please input the referral code you were invited with.</p>
+        <a href="#">About Referral Service (UNIQLO App)</a>
+        <a href="#">About Referral Service (Gu App)</a>
+
+        <hr>
+
+        <div>
+          <p>Subscribe to the UNIQLO mailing list to get $5 off your next $50+ online UNIQLO purchase. 
+            GU mailing list subscriptions are not eligible for the $5 off coupon.</p>
+            <ul>
+              <i id="checkBox1" class="fas fa-check-square relative top-[1.5em]"></i>
+              <li class="pl-[1.5em]">UNIQLO newsletter</li>
+               <i id="checkBox2" class="fas fa-check-square relative top-[1.5em]"></i>
+              <li class="pl-[1.5em]">GU e-newsletter</li>
+            </ul>
+            <p class="text-gray-600 text-[14px]">You can change your newsletters settings and subscribe other newsletters
+               in MEMBERSHIP page.</p>
+        </div>
+
+         <hr>
+
+         <div>
+          <h4>Membership agreement</h4>
+           <i id="checkBox3" class="far fa-square relative top-[1.5em]"></i>
+              <p class="text-[19px] pl-[2em]">I agree to UNIQLO and GU's terms of use and privacy policy. <span class="text-blue-800 font-bold">*</span></p>
+              <span class="text-gray-600 text-[18px]">By creating an account, you agree to privacy policy and terms + conditions.</span>
+
+               <i id="checkBox4" class="far fa-square relative top-[1.5em] right-[4em]"></i>
+              <p class="text-[19px] pl-[2em]">I am over 16 years old. <span class="text-blue-800 font-bold">*</span></p>
+              <!-- <p>Click to continue.</p> -->
+         </div>
+
+         <div class="flex flex-col gap-5 text-[20px] lg:flex-row ">
+           <a href="#" class="text-blue-600 flex gap-5"><img src="/images/uniqlo.png" alt="uniqloicon" class="w-[2em]" >Terms + conditions | privacy policy</a>
+           <a href="#" class="text-blue-600 flex gap-5"><img src="/images/guicon.png" alt="GU icon" class="w-[2em]">Terms + conditions | privacy policy</a>
+         </div>
+
+          <button type="submit" id="button" class="bg-black text-white text-[20px] py-[1em] rounded-[3em] hover:bg-gray-900">
+            PREVIEW</button>
+
+           </form>
+
+         <P class="text-[19px] leading-tight tracking-tight"><i class="fas fa-lock "></i> We protect all your sensitive information with TLS (Transport Layer Security)
+           encryption technology.
+            <span class="text-blue-600">[TLS (Transport Layer Security)]</span></P>
+           </div>
+    </main>
+
+    <footer class="px-8 py-[40px] flex flex-col bg-gray-100">
+    <a href="../main/cookie.html" class="font-[600] text-[20px] mb-3 tracking-tight">Cookie Settings</a>
+    <hr class="border-t border-gray-400">
+    <div class="text-[18px] text-gray-700 pt-[2em] tracking-tight lg:flex lg:gap-3">
+    <p>Copyright &#169 UNIQLO Co., Ltd. All rights reserved. | Copyright &#169 G.U. CO., Ltd All rights reserved.</p>
+     </div>
+  </footer>
+    <script src="/jsfile/accountRegistry.js"></script>
+</body>
+</html>

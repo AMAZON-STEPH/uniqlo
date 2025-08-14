@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+   <link rel="icon" href="/images/uniqlo.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   
+</head>
+<body class="overflow-x-hidden">
+  <header class="fixed bg-white w-full z-40">
+    <div class="flex items-center gap-5 p-6" >
+    <img src="/images/uniqlo.png" alt="uniqloicon"  class="w-[3em]" >
+    <img src="/images/guicon.png" alt="GU icon" class="w-[3em]">
+    </div>
+    <hr>
+    </header>
+
+    <main class=" relative top-[5em] start-0 ">
+    <h3 class="text-3xl font-bold px-6 py-[1.5em]">Login</h3>
+    <hr>
+    <div class="flex flex-col lg:flex-row lg:gap-10 mt-5 px-6 mb-[10em]">
+      <div class="flex flex-col gap-4 mt-5 px-6">
+      <div class="flex flex-col gap-">
+      <label for="email" class="text-2xl mb-2">Email address</label>
+      <input type="email" name="email" id="emailAddress" placeholder="XXX@uniqlo.com" class="border border-gray-800 py-5 px-2 placeholder:text-2xl
+      lg:pr-[7em]">
+      </div>
+      <p id="p2" class="text-[17px] -mt-[1em]"></p>
+
+      <div class="flex flex-col">
+       <label for="password" class="text-2xl mb-2">Password</label>
+      <input id="password" type="password" name="password" id="" placeholder="Please enter a password" class="border border-gray-800 py-5 px-2 placeholder:text-2xl
+       lg:pr-[7em] lg:w-[30em] ">
+       <i id="show" class="fas fa-eye-slash text-2xl relative bottom-[2em] left-[21em] hover:text-gray-500 font-light"></i>
+       <p id="p1" class="text-[17px] -mt-[2em] mb-[3em]"></p>
+      </div>
+
+      <button type="submit" id="button" class="bg-black text-white text-[20px] py-[1em] rounded-[3em] hover:bg-gray-900">LOG IN</button>
+      <a href="../main/passwordreset.html" class="text-blue-800 hover:text-blue-600 ">Forgot your password?</a>
+      <hr class="border-t border-black mb-[3em] lg:hidden">
+      </div>
+
+      <div class="flex flex-col gap-6 mb-[1em]">
+        <h3 class="text-2xl">Create an account</h3>
+        
+        <a href="/main/accountRegistry.html">
+        <button class="bg-white text-black border border-black w-full text-[20px] py-[1em] rounded-[3em]">CREATE AN ACCOUNT</button></a>
+
+        <p class="text-[20px]">Streamline checkout and register today for free!</p>
+        <p class="text-[20px]">Create an account and get a coupon</p>
+      </div>
+    </div>
+    </main>
+
+     <aside class="fixed top-[25em] left-[33em] rounded-[2em] lg:left-[80em] lg:top-[27em]" style="box-shadow: 0px 0px 15px black;">
+      <span class="bg-red-700 px-1 rounded-[50%] absolute left-[3.5em] bottom-[6.5em] text-[11px] font-bold">1</span>
+      <p class="p-[5px] flex flex-col text-[20px] font-bold z-40 bg-white rounded-[50%]" ><i class="fas fa-comment text-5xl"></i>Chat</p>
+    </aside>
+    <footer class="bg-blue-100 px-5 py-5 flex flex-col gap-3 lg:gap-10">
+    <div class="flex flex-col gap-5 text-[20px] lg:flex-row ">
+    <a href="#" class="text-blue-600 flex gap-5"><img src="/images/uniqlo.png" alt="uniqloicon" class="w-[2em]" >Terms + conditions | privacy policy</a>
+    <a href="#" class="text-blue-600 flex gap-5"><img src="/images/guicon.png" alt="GU icon" class="w-[2em]">Terms + conditions | privacy policy</a>
+    </div>
+    <hr class="border-t border-gray-700">
+    <p class="text-[17px] text-gray-700">Copyright &#169 UNIQLO Co., Ltd. All rights reserved. | Copyright &#169 G.U. CO., Ltd All rights reserved</p>
+    </footer>
+  </header>
+  <script src="/jsfile/login.js"></script>
+</body>
+</html>
