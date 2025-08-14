@@ -1,4 +1,4 @@
 
 document.getElementById("Top").onclick = () => {
-  window.location.href = "/main/index.html";
+  window.location.href = "/index.html";
 };

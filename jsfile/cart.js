@@ -13,5 +13,5 @@ removeLogin.addEventListener("click", () => {
 })
 
 shopping.onclick = () => {
-  window.location.href = "/main/index.html";
+  window.location.href = "/index.html";
 };
