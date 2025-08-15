@@ -48,7 +48,7 @@ const removeMenu = document.getElementById("removeMenu")
 // })
 
 function currentfile(){
-    window.location.href = "../main/index.html";
+    window.location.href = "/index.html";
 }
 removeMenu.addEventListener("click", () => {
    currentfile()
