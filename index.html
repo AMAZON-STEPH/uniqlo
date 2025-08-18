@@ -15,22 +15,24 @@
      text-white bg-transparent items-center gap-10 fixed z-40 
     ">
 
-     <div class="flex  items-center gap-8 w-[14%]">
+     <div class="flex items-center gap-8 w-[14%]">
       <img class="size-10" src="./images/uniqlo.png">
       <img class="size-10" src="./images/uniqlo.png" alt="">
      </div>
 
-     <nav style=" text-shadow:2px 2px 1px black; font-family:sans-serif; " class="font-twemoji flex 
-      w-[40%] items-center gap-[2em] sm:gap-[7em] lg:gap-[9em] justify-center absolute top-[3em] lg:justify-around lg:top-[0em] lg:relative" >
-      <a class="text-[19px] active:underline underline" href="/index.html">WOMEN</a>
-      <a class="text-[19px] active:underline" href="/main/men.html">MEN</a>
-      <a class="text-[19px] active:underline" href="/main/kids.html">KIDS</a>
-      <a class="text-[19px] active:underline" href="/main/babys.html">BABY</a>
+     <nav style=" text-shadow:2px 2px 1px black;" class="flex 
+      w-[40%] items-center gap-[2em] sm:gap-[7em] lg:gap-[9em] justify-center absolute top-[3em] lg:gap-[6em] lg:top-[0em] lg:relative" >
+      <a class="text-[16px] active:underline underline" href="/index.html">WOMEN</a>
+      <a class="text-[16px] active:underline" href="/main/men.html">MEN</a>
+      <a class="text-[16px] active:underline" href="/main/kids.html">KIDS</a>
+      <a class="text-[16px] active:underline" href="/main/babys.html">BABY</a>
     </nav>
-    <div class="w-[3%] flex items-center gap-9">
+
+    <div class="w-[6%] flex items-center gap-9">
       <i class="fa-solid fa-ellipsis-vertical text-2xl relative inline-block " type="button" id="menu"></i>
       <a href="../main/menu.html"><i id="bars" class="text-2xl fas fa-bars" type="button"></i></a>
-    <div id="menudisplay" class="flex flex-col items-center bg-white gap-4 w-] text-black lg:justify-around hidden absolute p-3 right-3 top-12">
+
+    <div id="menudisplay" class="flex flex-col items-center bg-white gap-4 text-black lg:justify-around hidden absolute p-3 right-3 top-12">
       <i id="removeOption" class="fas fa-remove absolute left-[3em] top-2 text-[2em]"></i>
         <i class="text-2xl fas fa-search  relative inline-block hover:bg-gray-100  pr-[8em] mt-[3em] pl-2 w-[10%]" type="button" id="search"></i>
         <i class="text-2xl far fa-heart relative hover:bg-gray-100 w-[10%] pr-[8em] mt-6 pl-2" type="button"></i>
@@ -40,16 +42,16 @@
       </div>
       </div>
 
-      <div class="absolute -top-12 py-[8px] hidden  bg-white text-black w-[100%] flex flex-col gap-[1em] h-screen lg:h-[80vh] z-40 " id="searchDisplay">
+      <div class="absolute -top-12 py-[8px] hidden  bg-white text-black w-[100%] flex flex-col gap-[1em] h-screen lg:h-[80vh] z-40 " id="searchDisplay" style="scrollbar-width: none;">
         <i class="fas fa-chevron-left absolute text-2xl top-6 left-4" id="leftarrow"></i>
        <i class="absolute top-[1em] left-[3em] text-2xl z-40 fas fa-search "></i> 
-       <input class="ml-14 relative px-[3.5em] w-[36em] py-[1.2em] placeholder:text-[22px] border border-[1px] rounded-[4em] " type="search" name="search" placeholder="Search by keyword">
+       <input class="ml-14 relative px-[3.5em] w-[36em] py-[1em] placeholder:text-[22px] border border-[1px] rounded-[4em] " type="search" name="search" placeholder="Search by keyword">
         <div class="px-[45px] flex items-center gap-[2em] tracking-tight text-[15px] justify-start font-light">
          <p class="flex flex-col"><i class="fas fa-camera px-3 text-[23px] text-gray-700"></i>Image <br/> Search</p>
          <P class="flex flex-col"><i class="fas fa-store px-2 text-[23px] text-gray-700"></i>Store</P>
          <p class="flex flex-col"><i class="far fa-message px-[4px] text-[23px] text-gray-700"></i>FAQ </p>
         </div>
-        <hr class="mb-[1em] ">
+        <hr class="mb-[1em]">
         <p class="text-[21px] px-[24px]">Trending</p>
 
         <div class="px-[25px] flex flex-row overflow-scroll " style="scrollbar-width: none;">
@@ -78,8 +80,6 @@
         <i id="trash" class="fas fa-trash z-40 relative text-[20px] text-gray-600"></i></p>
       <hr>
       <p class=" px-[24px] text-[21px] mt-4">You can see your search history here</p>
-      </div>
-
       </div>
 
     </header>
